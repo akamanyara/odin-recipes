@@ -1,0 +1,71 @@
+/* Generic CSS rules */
+html {
+    box-sizing: border-box;
+    font-family: "Monaco", monospace;
+}
+
+*, *::after, *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+body {
+    background-color: gray;
+    color: whitesmoke;
+}
+
+/* link style */
+a:link { color: whitesmoke }
+a:visited { color: lightgray; }
+a:hover { color: aqua; }
+
+footer {
+    text-align: center;    
+}
+
+img {
+    display: block;
+    margin: auto; 
+    height: 400px;
+}
+
+.title {
+    text-align: center;
+    font-size: 5em;
+}
+
+.title-nav {
+    width: 200px;
+    padding: 10px;
+    margin: 5px auto;
+    text-align: center;
+    font-size: 20px;
+}
+
+.recipe-list {
+    width: 200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.description,
+.ingredients,
+.steps {
+    padding: 15px;
+    margin: 5px;
+    font-size: 15px;
+}
+
+.subtitle {
+    margin-bottom: 15px;
+}
+
+.ingredients ul, .steps ol {
+    padding-left: 20px;
+}
+
+.steps ol li {
+    margin-left: 10px;
+    padding: 4px;
+}
